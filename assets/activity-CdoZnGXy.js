@@ -1,1 +1,0 @@
-import{t as e}from"./ClearanceDetail-b4Oio_oE.js";import{t}from"./react-BKgmJiQj.js";var n=t();function r({activityId:t}){return(0,n.jsx)(e,{activityId:t})}export{r as ActivityClearanceTab};
