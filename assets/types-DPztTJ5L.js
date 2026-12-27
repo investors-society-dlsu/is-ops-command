@@ -1,0 +1,1 @@
+var e=[`Not started`,`Submitted`,`In progress`,`Returned`,`Done`,`Not required`],t=[`Not started`,`Requested`,`In progress`,`Ready`,`Done`,`Not required`];export{e as n,t};

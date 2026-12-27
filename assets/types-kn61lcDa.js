@@ -1,0 +1,1 @@
+var e=[`Receipt`,`Issue`,`Checkout`,`Return`,`Transfer`,`Adjustment`],t=[`Lost`,`Broken`,`Expired`,`Count correction`,`Other`],n=`Waiting for EVP approval`;export{e as n,n as r,t};

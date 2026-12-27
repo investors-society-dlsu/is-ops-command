@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{r as t}from"./react-BKgmJiQj.js";var n=e(t(),1),r=(0,n.createContext)(null);function i(){let e=(0,n.useContext)(r);if(!e)throw Error(`useSession() is used outside <AuthGate>.`);return e}function a(){return(0,n.useContext)(r)}export{a as n,i as r,r as t};

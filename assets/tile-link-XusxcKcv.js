@@ -1,0 +1,1 @@
+var e=`rounded-md text-inherit underline decoration-dusk-300 underline-offset-4 hover:text-iris-800 hover:decoration-iris-400 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-iris-400`;export{e as t};

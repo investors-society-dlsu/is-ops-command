@@ -1,0 +1,1 @@
+var e=[`Not yet started`,`Contacted officer/supplier`,`In progress`,`Emailing`,`JL signing`,`Initial submission`,`Pended by CSO`,`Pended submission`,`Approved`,`Accomplished`,`Cancelled`];export{e as t};
