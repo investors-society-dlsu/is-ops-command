@@ -1,0 +1,1 @@
+import{it as e}from"./index--8pvpCAl.js";import{r as t}from"./session-oO1ltYlz.js";function n(){let{isEvp:n}=e();return t().profile.manages_logins??n}export{n as t};
