@@ -1,0 +1,1 @@
+import{n as e}from"./tanstack-bQF50dhD.js";import{d as t}from"./directory-h1WcS8La.js";import{Tt as n}from"./index-DauIlLX9.js";var r=()=>e({queryKey:n.committees,queryFn:t});function i(e,t,n){return(t??[]).map(t=>({division:t,committees:(e??[]).filter(e=>e.division===t.code&&(e.active||e.id===n))})).filter(e=>e.committees.length>0)}export{r as n,i as t};

@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{r as t}from"./react-BKgmJiQj.js";var n=e(t(),1);function r(e){let[t,r]=(0,n.useState)(0);return(0,n.useEffect)(()=>{if(!t)return;let n=e.current?.querySelector(`[aria-invalid="true"]`);n?.focus({preventScroll:!0}),n?.scrollIntoView({block:`center`})},[e,t]),()=>r(e=>e+1)}export{r as t};
